@@ -26,14 +26,18 @@ is close (63% vs 60%). Details and open guesses are in each folder's README.
 | `phase4_memory/` | ICDL embedding learner on the arm's play sessions, basin analysis |
 | `phase5_reach_memory/` | The memory inside the reach loop, MuJoCo closed-loop test |
 | `demo_html/` | The two demo pages and the script that records the replay |
-| `ez_reach/` | Placeholder: the E-Z play generator is not included (see below) |
+| `ez_reach/` | Recorded E-Z play sessions and a replay stand-in for the E-Z code (see below) |
 
-Model weights (`.pt`, `.npz`) are not included; the result tables, JSON summaries and plots are.
+Trained models (`.pt`, `.npz`) and saved activations are included next to each phase's results, so the tables and plots can be recomputed without retraining.
 
 ## The E-Z model
 The E-Z memory model is under review for publication, so its equations and code are not included here.
-Scripts that generate new play sessions need it. If you would like the memory model code for research,
-please reach out to the author by email.
+Instead, `ez_reach/` replays the play sessions the real model produced, for every session the scripts here use,
+so all results can be rerun (checked: identical sessions). New sessions need the model itself: if you would like
+the memory model code for research, please reach out by email.
 
-## Install
+## Install and rerun
     pip install -r requirements.txt
+    cd phase5_reach_memory && python arm_reach_test.py --runs results/runs --n_sessions 20   # MuJoCo test of the saved memories
+Each folder's README lists its commands (training, tests, analysis). Phase 3 demonstrations are regenerated with
+`phase3_bc/gen_data.py` (about 4 min per seed), as they are too large to store.

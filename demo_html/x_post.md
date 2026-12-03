@@ -12,4 +12,4 @@ Can a robot learn from play the way toddlers do? A memory model of children's to
 
 4/ Memory trained on E-Z play learns faster: 28% after 3 training sessions vs 14% for random play (50% vs 37% after 75). Frequent toys carve deeper "valleys" in the embedding (r = 0.80 vs 0.21).
 
-5/ Caveats: simulated vision, a touch reveals the exact position, reaching only, 2 seeds; on the arm itself E-Z vs random training is close (63% vs 60%). Demos and code: [link]. The E-Z model itself is under review; reach out by email for its code.
+5/ Caveats: simulated vision, a touch reveals the exact position, reaching only, 2 seeds; on the arm itself E-Z vs random training is close (63% vs 60%). Demos and code: [link]. The E-Z model itself is under review; please reach out by email for its code.

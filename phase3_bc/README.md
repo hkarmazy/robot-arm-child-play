@@ -10,7 +10,7 @@ First version (2026-12-01). Pure numpy plus MuJoCo, no PyTorch needed. Nothing i
 | `random_loc` | Same bins as `random_toy`, but each reach goes to a fresh uniformly random point |
 | `*_mm` | Movement-matched: in each session, the random condition's bins are kept in order until its movement steps equal E-Z's for that session |
 
-Each condition uses the same 75 child sessions (`ez_reach/data/child_triplets.csv`), one toy layout per session (shared by `ez` and `random_toy`), with chained bins (each starts where the last ended). There are 5 data seeds.
+Each condition uses the same 75 child sessions (`ez_reach/data/session_settings.csv`; sessions replayed from `ez_reach/data/recorded_series.npz`), one toy layout per session (shared by `ez` and `random_toy`), with chained bins (each starts where the last ended). There are 5 data seeds.
 
 ## Training regime (identical for every policy)
 - MLP 12 → 256 → 256 → 2 (ReLU). Inputs are scaled by fixed constants, the same for every condition.
