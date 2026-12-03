@@ -1,0 +1,4 @@
+mujoco>=3.1
+gymnasium>=1.0
+numpy
+pillow  # only for viz.py
