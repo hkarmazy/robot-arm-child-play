@@ -1,4 +1,4 @@
-# Learning to reach from toddler-like play
+# Learning to reach from child-like play
 
 A simulated robot arm that learns from its own reaches during play sessions shaped like children's toy play.
 A memory model of how children choose toys (E-Z) decides what the arm reaches for. The arm stores what its

@@ -1,10 +1,10 @@
 # Draft X posts
 
 ## Single post (under 280 characters)
-Can a robot learn from play the way toddlers do? A memory model of children's toy choices (E-Z) picks what a simulated arm reaches for. With an embedding memory of its own reaches, it touches 63% of toys vs 29% without, 81% by the 10th visit. Demo + code: [link]
+Can a robot learn from play the way children do? A memory model of children's toy choices (E-Z) picks what a simulated arm reaches for. With an embedding memory of its own reaches, it touches 63% of toys vs 29% without, 81% by the 10th visit. Demo + code: [link]
 
 ## Thread version
-1/ Toddlers don't play with toys at random: they return to a few favourites, and memory shapes which. Our E-Z memory model captures that. What happens if a robot arm plays the same way?
+1/ Children don't play with toys at random: they return to a few favourites, and memory shapes which. Our E-Z memory model captures that. What happens if a robot arm plays the same way?
 
 2/ E-Z picks which of 32 toys a simulated MuJoCo arm reaches for, using real children's session lengths and play rates. The arm sees each toy with 2 cm noise and must get within 1 cm.
 
